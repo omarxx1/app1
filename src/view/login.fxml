@@ -1,0 +1,5 @@
+<VBox spacing="15" alignment="CENTER" stylesheets="@../style/style.css">
+  <TextField fx:id="username" promptText="Username"/>
+  <PasswordField fx:id="password" promptText="Password"/>
+  <Button text="Login" onAction="#handleLogin"/>
+</VBox>
